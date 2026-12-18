@@ -11,7 +11,7 @@
 
 # 🛡️ Vulnerability Scanner Pro — Executable Release
 
-**© Edison Plaku — EXPLOITCARTEL**
+**© EXPLOITCARTEL**
 
 [![Release](https://img.shields.io/badge/Release-v3.0-red?style=for-the-badge&logo=github)](/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2064bit-0078D6?style=for-the-badge&logo=windows)](/)
@@ -133,7 +133,7 @@ These features require additional tools — **the exe works fine without them**.
 ```
 ┌─────────────────────────────────────────────────────┐
 │  🛡️  VULNERABILITY SCANNER PRO  v3.0                │
-│  © Edison Plaku  |  Web+Network+SQLi+Crawler+...    │
+│  © exploitcartel  |  Web+Network+SQLi+Crawler+...    │
 ├──────────┬──────────┬──────────┬───────────────────┤
 │ 🔍 Scanner│ 🔌 Plugins│ 🗺️ Map   │ ⚙️ Settings       │
 ├──────────┴──────────┴──────────┴───────────────────┤
@@ -184,7 +184,7 @@ EDUCATIONAL USE ONLY
 
 <div align="center">
 
-**© Edison Plaku 2026 — EXPLOITCARTEL**
+**© exploitcartel 2026 — EXPLOITCARTEL**
 
 *Security Research & Education*
 
